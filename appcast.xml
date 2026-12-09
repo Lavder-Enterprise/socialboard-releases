@@ -6,6 +6,15 @@
         <description>Socialboard for Mac updates.</description>
         <language>en</language>
         <item>
+            <title>0.6.0</title>
+            <pubDate>Wed, 09 Dec 2026 10:31:43 +0100</pubDate>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:10px 12px}</style>The engine keeps Claude Code up to date.]]></description>
+            <enclosure url="https://github.com/Lavder-Enterprise/socialboard-releases/releases/download/v0.6.0/Socialboard-0.6.0.zip" type="application/octet-stream" sparkle:edSignature="Z5dM3/WGnsy+oKEMrBrO3jCSqt0mJ4nbz+RVoYKd6pELpZfANfk1iskzyqfcl+T58F2rofsfH5GOc8Bt+gqHDw==" length="133319570" />
+        </item>
+        <item>
             <title>0.5.5</title>
             <pubDate>Tue, 24 Nov 2026 08:51:17 +0100</pubDate>
             <sparkle:version>24</sparkle:version>
