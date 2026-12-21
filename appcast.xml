@@ -6,6 +6,15 @@
         <description>Socialboard for Mac updates.</description>
         <language>en</language>
         <item>
+            <title>0.6.1</title>
+            <pubDate>Mon, 21 Dec 2026 17:53:50 +0100</pubDate>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>0.6.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<style>:root{color-scheme:light dark}body{font:13px -apple-system,sans-serif;margin:10px 12px}</style>Miglioramenti e correzioni.]]></description>
+            <enclosure url="https://github.com/Lavder-Enterprise/socialboard-releases/releases/download/v0.6.1/Socialboard-0.6.1.zip" type="application/octet-stream" sparkle:edSignature="xtYG20++dZmFKbkvS7OeoAQH7LnPu5LYhlgN0vwstUEYBsCpmyBtNgcX4ag4XwvYy2SdpoFFQkuvGzBTxn09BQ==" length="133347845" />
+        </item>
+        <item>
             <title>0.6.0</title>
             <pubDate>Wed, 09 Dec 2026 10:31:43 +0100</pubDate>
             <sparkle:version>25</sparkle:version>
